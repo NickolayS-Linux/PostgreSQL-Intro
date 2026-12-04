@@ -97,6 +97,8 @@ PersistentVolume и PersistentVolumeClaim
 
 <img width="1557" height="346" alt="изображение" src="https://github.com/user-attachments/assets/41ce1bb4-7a74-46f9-b390-87cc9332e973" />
 
+<img width="1557" height="97" alt="изображение" src="https://github.com/user-attachments/assets/579f9515-e00d-4ef1-b047-1322fbdab7f1" />
+
 Мы попали в консоль psql внутри кластера
 
 ДЗ выполнено
