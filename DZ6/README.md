@@ -21,10 +21,7 @@
 
 Запустим его с параметрами установленными по умолчанию в конфигурации PostgreSQL:
 
-<img width="1295" height="256" alt="изображение" src="https://github.com/user-attachments/assets/62ecfc4b-a06c-4490-bfff-fd9419666712" />
-
 <img width="480" height="220" alt="изображение" src="https://github.com/user-attachments/assets/96c10a69-22ca-4885-83d5-e87e0986a213" />
-
 
 **Приступим к оптимизация конфигурации (postgresql.conf)**
 
@@ -68,6 +65,6 @@
 
 <img width="1295" height="256" alt="изображение" src="https://github.com/user-attachments/assets/62ecfc4b-a06c-4490-bfff-fd9419666712" />
 
+Пролучили прирост в производительности PostgrSQL
 
-
-
+ДЗ выполнено.
