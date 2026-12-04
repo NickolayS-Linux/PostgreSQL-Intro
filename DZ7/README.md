@@ -4,9 +4,9 @@
 
 PostgreSQL в Minikube
 
-**Цель:
+**Цель:**
 
-развернуть PostgreSQL в локальном Kubernetes-кластере Minikube, обеспечить её доступность и масштабируемость;**
+**развернуть PostgreSQL в локальном Kubernetes-кластере Minikube, обеспечить её доступность и масштабируемость;**
 
 Запустим minikube
 
@@ -93,4 +93,10 @@ PersistentVolume и PersistentVolumeClaim
 Подключение к базе изнутри кластера
 
 Давайте проверим, что база доступна:
+
+<img width="1557" height="346" alt="изображение" src="https://github.com/user-attachments/assets/41ce1bb4-7a74-46f9-b390-87cc9332e973" />
+
+Мы попали в консоль psql внутри кластера
+
+ДЗ выполнено
 
