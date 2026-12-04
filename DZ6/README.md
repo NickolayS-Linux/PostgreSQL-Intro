@@ -66,3 +66,8 @@
 2. Повторим тест pgbench с точно такими же параметрами (-c, -j, -T), что и на первом этапе.
 3. Сравните показатели TPS и latency до и после.
 
+<img width="1295" height="256" alt="изображение" src="https://github.com/user-attachments/assets/62ecfc4b-a06c-4490-bfff-fd9419666712" />
+
+
+
+
